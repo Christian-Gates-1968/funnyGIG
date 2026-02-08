@@ -1,0 +1,13 @@
+
+.flower__image {
+    width: 25vmin;
+    height: 35vmin;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px; 
+    border: 5px solid #fff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    position: relative;
+    z-index: 1; /* Behind flowers potentially? Or in front? */
+    object-fit: cover;
+}

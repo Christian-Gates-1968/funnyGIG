@@ -1,40 +1,64 @@
 body {
   text-align: center;
-  margin-top: 30px;
+  margin-top: 10px; /* Reduced margin */
   font-family: "Courier";
   background-color: #fff5e4;
   color: #ff9494;
+  height: 100vh; /* Force full height */
+  overflow: hidden; /* Prevent scrolling */
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+  align-items: center; /* Center content horizontally */
 }
 #foodquestion {
-  font-size: 50px;
-  margin-bottom: 30px;
+  font-size: 35px; /* Reduced font size */
+  margin-bottom: 10px; /* Reduced margin */
+}
+.food-selection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 1000px; /* Constrain width */
+  margin: 0 auto;
 }
 .food-item {
   display: inline-block;
-  margin: 10px;
+  margin: 5px; /* Reduced margin */
   vertical-align: top;
   color: #ff9494;
 }
 .food-item img {
-  height: 200px;
-  width: 200px;
+  height: 120px; /* Reduced specific size */
+  width: 120px;  /* Reduced specific size */
   border-radius: 50%;
-  border: 5px solid #ff9494;
+  border: 4px solid #ff9494;
   object-fit: cover;
-  padding: 10px;
+  padding: 5px;
 }
 .food-item label {
   display: block;
+  font-size: 14px; /* Smaller labels */
 }
 .button {
-  padding: 10px 20px;
-  font-size: 18px;
+  padding: 12px 24px;
+  font-size: 20px;
   cursor: pointer;
   margin: 10px;
   font-family: "courier";
-  margin-bottom: 20px;
+  margin-top: 20px;
   background-color: #ffe3e1;
   color: #e67373;
-  border-radius: 12px;
-  border: 2px solid #ffe3e1;
+  border-radius: 25px; /* Rounder, cuter button */
+  border: 3px solid #ffe3e1;
+  transition: all 0.3s ease;
+  width: auto; /* Prevent stretching */
+  min-width: 200px;
+}
+.button:hover {
+  background-color: #ff9494;
+  color: #ffe3e1;
+  border-color: #ff9494;
+  transform: scale(1.05); /* Slight pop effect */
 }
